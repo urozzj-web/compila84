@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Enviar correo</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f7f7f7; padding: 30px; }
+    form { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    input, textarea { width: 100%; padding: 10px; margin-top: 10px; border: 1px solid #ccc; border-radius: 5px; }
+    button { background: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; margin-top: 10px; }
+    button:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <form action="sendmail.php" method="post">
+    <h2>Enviar correo HTML</h2>
+    <label>Remitente (From):</label>
+    <input type="email" name="from" placeholder="ejemplo@tudominio.com" required>
+
+    <label>Destinatario (To):</label>
+    <input type="email" name="to" placeholder="destinatario@correo.com" required>
+
+    <label>Asunto:</label>
+    <input type="text" name="subject" placeholder="Asunto del correo" required>
+
+    <label>Mensaje:</label>
+    <textarea name="message" rows="6" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+    <button type="submit">Enviar correo</button>
+  </form>
+</body>
+</html>
